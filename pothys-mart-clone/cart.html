@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — P-Mart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo"><a href="index.html">P-Mart</a></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cart-main">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+
+    <h3>Checkout</h3>
+    <form id="checkoutForm" class="checkout-form">
+      <input type="text" id="name" placeholder="Full name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="address" placeholder="Address" required />
+      <button type="submit" class="btn">Place Order (Fake)</button>
+    </form>
+
+    <div id="orderStatus"></div>
+  </main>
+
+  <footer class="site-footer"><p>© 2025 P-Mart — Demo clone</p></footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

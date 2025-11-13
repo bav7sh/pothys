@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>P-Mart — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo"><a href="index.html">P-Mart</a></div>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+
+      <div class="search-area">
+        <input id="searchInput" placeholder="Search products..." />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-img" src="images/banner1.jpg" alt="banner" />
+      <div class="hero-text">
+        <h1>Festive Offers — Up to 50% off</h1>
+        <a class="btn" href="#products">Shop Now</a>
+      </div>
+    </section>
+
+    <div class="section-title">Featured Products</div>
+    <section id="products" class="products-section">
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 P-Mart — Demo clone</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic Cotton Saree",
+      "category": "Clothing",
+      "price": 1499,
+      "image": "images/prod1.jpg",
+      "description": "Elegant cotton saree with traditional border. Lightweight and comfortable."
+    },
+    {
+      "id": 2,
+      "name": "Fresh Mango (1 Kg)",
+      "category": "Fruits",
+      "price": 249,
+      "image": "images/prod2.jpg",
+      "description": "Sweet seasonal mangoes sourced from local farms."
+    },
+    {
+      "id": 3,
+      "name": "Mixer Grinder 500W",
+      "category": "Home Appliances",
+      "price": 2999,
+      "image": "images/prod3.jpg",
+      "description": "Powerful 500W mixer grinder with three stainless steel jars."
+    },
+    {
+      "id": 4,
+      "name": "Daily Essentials Grocery Pack",
+      "category": "Groceries",
+      "price": 799,
+      "image": "images/prod4.jpg",
+      "description": "Family grocery pack with staples — rice, oil, spices and more."
+    }
+  ],
+  "orders": []
+}
